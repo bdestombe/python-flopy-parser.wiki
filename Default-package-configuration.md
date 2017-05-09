@@ -1,4 +1,5 @@
-* [[zone]]
+* [zone](#zone)
+
 # swttest
 This is a file is written using a pre-release version of the meta-flopy-scripting package
 
