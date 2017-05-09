@@ -1,5 +1,5 @@
 1. Bump version number in `./flopymetascript/verion.py`
-2. Pycharm -> tag
+2. Pycharm -> tag, with the version number as name
 3. Pycharm -> push
 4. Terminal -> 
 ```zsh
