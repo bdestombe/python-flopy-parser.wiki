@@ -1,3 +1,3 @@
 Welcome to the flopymetascript wiki!
 
-[[README.md]]
+* [[Default package configuration]]
